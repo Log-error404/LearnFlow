@@ -1,0 +1,64 @@
+:root {
+  --lf-bg: #F7F7F5;
+  --lf-surface: #FFFFFF;
+  --lf-text: #202321;
+  --lf-muted: #69716B;
+  --lf-accent: #526B56;
+  --lf-accent-hover: #435847;
+  --lf-accent-fg: #FFFFFF;
+  --lf-border: #E2E5E0;
+  --lf-soft: #F0F3EF;
+}
+
+body {
+  background-color: var(--lf-bg);
+  color: var(--lf-text);
+}
+
+.bg-lf-bg { background-color: var(--lf-bg) !important; }
+.bg-lf-surface,
+.bg-white { background-color: var(--lf-surface) !important; }
+.bg-lf-soft { background-color: var(--lf-soft) !important; }
+.bg-lf-accent {
+  background-color: var(--lf-accent) !important;
+  color: var(--lf-accent-fg) !important;
+}
+.hover\:bg-lf-accentHover:hover { background-color: var(--lf-accent-hover) !important; }
+.text-lf-text { color: var(--lf-text) !important; }
+.text-lf-muted { color: var(--lf-muted) !important; }
+.text-lf-accent { color: var(--lf-accent) !important; }
+.border-lf-border { border-color: var(--lf-border) !important; }
+.border-lf-accent { border-color: var(--lf-accent) !important; }
+
+input,
+select,
+textarea {
+  background-color: var(--lf-surface);
+  color: var(--lf-text);
+  border-color: var(--lf-border);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--lf-muted);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--lf-accent);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #8B928A;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #69716B;
+}
